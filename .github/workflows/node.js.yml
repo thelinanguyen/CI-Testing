@@ -5,7 +5,6 @@ on:
   push:
     branches:
       - main
-      - 'feature/*'
   pull_request:
     branches:
       - main
@@ -33,3 +32,10 @@ jobs:
 
       - name: Run tests with coverage
         run: npm run test:coverage
+
+      - name: Send coverage to Coveralls
+        if: always()
+        uses: coverallsapp/github-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path-to-lcov: ./coverage/lcov.info
