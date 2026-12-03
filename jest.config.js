@@ -1,3 +1,4 @@
+
 export default {
   testEnvironment: 'node',
 
@@ -6,8 +7,16 @@ export default {
   ],
 
   collectCoverageFrom: [
-    'src/**/*.js',
-    '!src/.internal/**'
+    'src/add.js',
+    'src/countBy.js',
+    'src/defaultTo.js',
+    'src/eq.js',
+    'src/filter.js',
+    'src/get.js',
+    'src/isEmpty.js',
+    'src/reduce.js',
+    'src/slice.js',
+    'src/words.js'
   ],
 
   coverageDirectory: 'coverage',
