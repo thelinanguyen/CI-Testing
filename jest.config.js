@@ -30,6 +30,5 @@ export default {
       testMatch: ['**/tests/AI-assisted/**/*.test.js']
     }
   ],
-
   transform: {}
 }
