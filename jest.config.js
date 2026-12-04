@@ -1,6 +1,7 @@
 
 export default {
   testEnvironment: 'node',
+  collectCoverage: true,
 
   testMatch: [
     '**/tests/**/*.test.js'
@@ -19,11 +20,16 @@ export default {
     'src/words.js'
   ],
 
-  coverageDirectory: 'coverage',
+  projects: [
+    {
+      displayName: "manual",
+      testMatch: ['**/tests/Self-designed/**/*.test.js']
+    },
+    {
+      displayName: "ai",
+      testMatch: ['**/tests/AI-assisted/**/*.test.js']
+    }
+  ],
 
-  coverageReporters: [
-    'text',
-    'lcov',
-    'html'
-  ]
+  transform: {}
 }

@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - 'feature/rebuild-github-workflow'
   pull_request:
     branches:
       - main
@@ -28,10 +29,13 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
-      - name: Run tests with coverage
-        run: npm run test:coverage
+      - name: Build (if present)
+        run: npm run build --if-present
+
+      - name: Run tests
+        run: npm test
 
       - name: Send coverage to Coveralls
         if: always()
