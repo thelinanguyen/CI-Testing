@@ -1,4 +1,5 @@
 # Software Testing Assignment
+[![Coverage Status](https://coveralls.io/repos/github/thelinanguyen/CI-Testing/badge.svg)](https://coveralls.io/github/thelinanguyen/CI-Testing)
 
 ## Overview
 
